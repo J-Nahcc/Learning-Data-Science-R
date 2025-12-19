@@ -1,9 +1,9 @@
-# 学习日志
+# LEARNING JOURNAL
 
-### 📅 学习路线
-- [x] 注册 GitHub
-- [ ] 完成 edX R Basics 课程
-- [ ] DataCamp R 基础练习
+### 📅 Learning Path
+- [x] Register for GitHub
+- [ ] Finish edX R Basics course
+- [ ] DataCamp R basic practice
 
-### 🛠 工具箱
+### 🛠 Tool-Box
 - R (RStudio)
